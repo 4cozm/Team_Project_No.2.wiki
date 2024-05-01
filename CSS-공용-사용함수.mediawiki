@@ -1,0 +1,25 @@
+:root {
+    --pinkLight: #F2BDC7;
+    --pinkMedium: #D96C9F;
+    --pinkDark: #D96F66;
+    --brownDark: #402028;
+    --backGround: #746969;
+    --inputBox: #FFDC7B;
+}
+
+<img width="221" alt="image" src="https://github.com/4cozm/Team_Project_No.2/assets/49065386/88ef0fe9-033b-40d7-b900-d99affcc2275">
+
+
+사용 방법
+@import "CSS/colors.css"; 
+
+위치 정보가 맞는지 꼭 확인!
+
+body {
+  background-color: var(--backGround);
+}
+
+.button {
+  background-color: var(--backGround);
+  color: var(--pinkDark);
+}
